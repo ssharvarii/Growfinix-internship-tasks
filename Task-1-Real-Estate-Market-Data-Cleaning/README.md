@@ -114,16 +114,17 @@ The lookup retrieves the corresponding historical sale price for each property.
 ## 📁 Repository Structure
 
 ```text
-Task-01-Real-Estate/
+Task-1-Real-Estate-Market-Data-Cleaning/
 ├── README.md
 ├── Real_Estate_Data.xlsx
 └── screenshots/
     ├── 01_power_query_imported.png
     ├── 02_duplicates_removed.png
     ├── 03_zip_codes_handled.png
-    └── 04_standardized_text.png
+    ├── 04_standardized_text.png
+    └── 05_lookup_merged_data.png
 ```
-
+- **Workbook:** [Real_Estate_Data.xlsx](./Real_Estate_Data.xlsx)
 ---
 
 ## 📈 Conclusion
