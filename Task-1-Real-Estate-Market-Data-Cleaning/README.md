@@ -57,7 +57,7 @@ The project uses a synthetic dataset representing property listings in Manresa, 
 - Converted the raw property dataset into an Excel table named `PropertyListings`.
 - Imported the dataset into Power Query Editor.
 
-![Power Query Import](screenshots/01_power_query_imported.png.png)
+![Power Query Import](screenshots/01_power_query_imported.png)
 
 ### 2. Data Type Correction and Duplicate Removal
 
@@ -66,7 +66,7 @@ The project uses a synthetic dataset representing property listings in Manresa, 
 - Removed duplicates using the `Property_ID` column.
 - Reduced the dataset from 12 records to 10 unique properties.
 
-![Duplicates Removed](screenshots/02_duplicates_removed.png.png)
+![Duplicates Removed](screenshots/02_duplicates_removed.png)
 
 ### 3. Missing ZIP Code Handling
 
@@ -74,7 +74,7 @@ The project uses a synthetic dataset representing property listings in Manresa, 
 - Marked unavailable ZIP codes as `Unknown` rather than assigning unverified values.
 - Retained all valid property records.
 
-![ZIP Codes Handled](screenshots/03_zip_codes_handled.png.png)
+![ZIP Codes Handled](screenshots/03_zip_codes_handled.png)
 
 ### 4. Text Standardization
 
@@ -82,7 +82,7 @@ The project uses a synthetic dataset representing property listings in Manresa, 
 - Used `Trim` to remove unnecessary whitespace.
 - Applied consistent capitalization to categorical values.
 
-![Text Standardized](screenshots/04_standardized_text.png.png)
+![Text Standardized](screenshots/04_standardized_text.png)
 
 ### 5. Historical Sales Data Integration
 
@@ -118,10 +118,10 @@ Task-01-Real-Estate/
 ├── README.md
 ├── Real_Estate_Data.xlsx
 └── screenshots/
-    ├── 01_power_query_imported.png.png
-    ├── 02_duplicates_removed.png.png
-    ├── 03_zip_codes_handled.png.png
-    └── 04_standardized_text.png.png
+    ├── 01_power_query_imported.png
+    ├── 02_duplicates_removed.png
+    ├── 03_zip_codes_handled.png
+    └── 04_standardized_text.png
 ```
 
 ---
