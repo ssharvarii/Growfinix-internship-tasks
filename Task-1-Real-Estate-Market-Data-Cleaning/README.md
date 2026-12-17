@@ -96,6 +96,7 @@ The project uses a synthetic dataset representing property listings in Manresa, 
 
 The lookup retrieves the corresponding historical sale price for each property.
 
+![Data Integration](screenshots/05_lookup_merged_data.png)
 ---
 
 ## 💡 Key Learnings
