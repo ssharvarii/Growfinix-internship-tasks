@@ -1,0 +1,6 @@
+stadium_name,city,pitch_type,matches_played,wins,losses,win_rate_pct,avg_kkr_rr,avg_opp_rr,nrr_diff,stadium_rank
+M. Chinnaswamy Stadium,Bengaluru,Batting,1,1,0,100,11.27,9.1,2.17,1
+Arun Jaitley Stadium,Delhi,Batting,1,1,0,100,10.2,9.5,0.7,2
+Eden Gardens,Kolkata,Balanced,6,5,1,83.33,9.96,9.36,0.6,3
+M. A. Chidambaram Stadium,Chennai,Spin-Friendly,2,1,1,50,8.72,6.63,2.09,4
+Wankhede Stadium,Mumbai,Batting,2,1,1,50,7.91,8.76,-0.85,5
